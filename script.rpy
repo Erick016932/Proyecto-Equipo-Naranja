@@ -270,7 +270,7 @@ label epilogo_tony:
     else:
         tony "Descansar me ayudó. Cuando esté listo, buscaré apoyo y pensaré en mis opciones."
     stop music fadeout 1.5
-    return
+    
 
    
 
