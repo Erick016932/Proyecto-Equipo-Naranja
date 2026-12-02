@@ -22,7 +22,3 @@ Proyecto de videojuego desarrollado con integración de estructuras de datos y c
 * `ProyectoEquipoNaranja/Services/` — Lógica de operaciones y mecánicas del juego.
 * `ProyectoEquipoNaranja/Program.cs` — Punto de entrada y menú de consola.
 * `script.rpy` — Guion, variables, decisiones y finales de la novela visual.
-
-## Créditos
-* Desarrollo y documentación: Erick de Jesús Coxca Hernández.
-* Recursos multimedia (fondos, personajes y pistas de audio): archivos locales del proyecto para fines académicos.
