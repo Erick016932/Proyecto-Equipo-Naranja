@@ -17,3 +17,12 @@ Proyecto de videojuego desarrollado con integración de estructuras de datos y c
 * ## Evidencias de Pruebas y Correcciones
 * **Prueba 1 (Flujo y variables en Ren'Py):** Se detectaron variables sin inicializar (`valentia_tony`, `confianza_coral`, `ruta_coral`) y un bloque `if/elif` desindentado en `script.rpy`. **Corrección:** Se declararon con `default` al inicio y se reestructuró el menú de decisiones.
 * **Prueba 2 (Compilación y estructuras):** Verificación de ejecución en consola y validación con herramienta *Lint* de Ren'Py sin errores críticos.
+## Estructura del Proyecto
+* `ProyectoEquipoNaranja/Models/` — Modelos y estructuras de datos en C#.
+* `ProyectoEquipoNaranja/Services/` — Lógica de operaciones y mecánicas del juego.
+* `ProyectoEquipoNaranja/Program.cs` — Punto de entrada y menú de consola.
+* `script.rpy` — Guion, variables, decisiones y finales de la novela visual.
+
+## Créditos
+* Desarrollo y documentación: Erick de Jesús Coxca Hernández.
+* Recursos multimedia (fondos, personajes y pistas de audio): archivos locales del proyecto para fines académicos.
